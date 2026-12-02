@@ -5,9 +5,11 @@ import heapq
 def solution(lines):
     id_counter = defaultdict(int)
     top_3 = []
+    # Pass 1 to keep track of id counts
     for line in lines:
         id = int(line)
         id_counter[id] += 1
+    # Pass 2 to use min heap to keep track of top 3 most occuring ids.
     for id, count in id_counter.items():
         if len(top_3) < 3:
             heapq.heappush(top_3, (count, id))
