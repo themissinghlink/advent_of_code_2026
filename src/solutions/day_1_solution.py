@@ -1,0 +1,21 @@
+from collections import defaultdict
+
+import heapq
+
+def solution(lines):
+    id_counter = defaultdict(int)
+    top_3 = []
+    for line in lines:
+        id = int(line)
+        id_counter[id] += 1
+    for id, count in id_counter.items():
+        if len(top_3) < 3:
+            heapq.heappush(top_3, (count, id))
+        elif id_counter[id] > top_3[0][0]:
+            heapq.heapreplace(top_3, (count, id))
+    print(f"largest 3 is: {top_3}")
+    output = top_3[0][1] * top_3[1][1] * top_3[2][1]
+    print(output)
+
+    
+    
