@@ -1,6 +1,7 @@
 from collections import defaultdict
 from enum import Enum
 
+
 def convert_to_instruction(waypoint):
     if waypoint is Waypoint.R:
         return "r"
