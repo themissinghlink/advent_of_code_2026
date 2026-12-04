@@ -22,22 +22,4 @@ def solution(lines):
                         part2 += 1
     print(part1, part2)
     return part1, part2
-
-# def solution(lines):
-#     num_rows, num_columns = len(lines), len(lines[0])
-#     # construct forest
-#     forest = Forest(num_columns, num_rows)
-#     for y, line in enumerate(lines):
-#         for x, val in enumerate(list(line)):
-#             if val == "#":
-#                 forest.add_tree(x, y)
-#     squares = forest.find_squares()
-#     print(f"Number of squares is: {len(squares)}")
-
-#     rotated_squares = forest.find_rotated_squares()
-#     print(f"Number of rotated squares is: {len(rotated_squares)}")
-
-
-
-
         

@@ -1,6 +1,5 @@
-from enum import Enum
 from collections import defaultdict
-
+from enum import Enum
 
 PATH = "ROYGBV"
 
@@ -93,7 +92,7 @@ def rearrange_instructions(program: list[chr]):
 
 def solution(lines):
     for line in lines:
-        print("")
+        print()
         program = list(line)
         distance = get_total_distance(program)
         print(f"Distance traveled is: {distance}")

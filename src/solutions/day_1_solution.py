@@ -1,6 +1,6 @@
+import heapq
 from collections import defaultdict
 
-import heapq
 
 def solution(lines):
     id_counter = defaultdict(int)
