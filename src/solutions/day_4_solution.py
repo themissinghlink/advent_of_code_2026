@@ -54,6 +54,3 @@ def solution(lines):
 
     min_instructions_for_barcode, instructions = get_smallest_instructions(giant_barcode)
     print(f"Answer to part 2 is: {min_instructions_for_barcode}")
-
-
-        
